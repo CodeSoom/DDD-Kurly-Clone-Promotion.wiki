@@ -4,4 +4,5 @@
     * 할인을 등록할 수 있다(You can register for a discount)
 * 할인중인 상품(products on discount)
 
+![class-diagram](http://www.plantuml.com/plantuml/proxy?src=https://github.com/eastshine-high/possessions/blob/main/diagram/Practice.puml)
 
