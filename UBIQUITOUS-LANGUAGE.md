@@ -3,6 +3,7 @@
 할인(Discount)<br>
 쿠폰(Coupon)
 <hr>
+
 ### 할인(Discount)
 * `할인`을 `상품`에 등록할 수 있다. (Discounts can be registered on products)
     * `할인` 대상 `상품`을 정할 수 있다. (You can set a discount product)
