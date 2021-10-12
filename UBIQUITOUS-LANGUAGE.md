@@ -1,6 +1,6 @@
 ## 주요 도메인
 
-할인(Discount)
+할인(Discount)<br>
 쿠폰(Coupon)
 
 <hr>
